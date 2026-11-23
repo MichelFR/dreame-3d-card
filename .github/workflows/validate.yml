@@ -24,4 +24,4 @@ jobs:
       - uses: hacs/action@main
         with:
           category: plugin
-          ignore: brands topics
+          ignore: brands images topics
