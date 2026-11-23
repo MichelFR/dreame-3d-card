@@ -1,0 +1,19 @@
+{
+  "name": "dreame-3d-card",
+  "version": "0.7.1",
+  "description": "Home Assistant Lovelace card: interactive 3D home generated from a Dreame robot vacuum's raw lidar map (Tasshack dreame-vacuum integration).",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "build": "esbuild src/dreame-3d-card.js --bundle --format=esm --minify --target=es2022 --legal-comments=none --outfile=dist/dreame-3d-card.js",
+    "watch": "npm run build -- --watch",
+    "lint": "eslint src"
+  },
+  "devDependencies": {
+    "@eslint/js": "10.0.1",
+    "esbuild": "0.28.2",
+    "eslint": "10.15.0",
+    "globals": "17.14.0"
+  }
+}
